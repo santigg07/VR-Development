@@ -1,0 +1,75 @@
+# Este .gitignore excluye archivos temporales y generados por Unity
+
+# Carpetas generadas por Unity (las más pesadas)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Assets importados automáticamente
+MemoryCaptures/
+
+# Nunca ignorar los metaarchivos de Assets ni ProjectSettings
+![Aa]ssets/**/*.meta
+![Pp]rojectSettings/**/*.meta
+
+# Archivos de Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Archivos de Unity
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Configuraciones locales de Unity
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Crash reports de Unity
+sysinfo.txt
+*.stackdump
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Archivos de sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
