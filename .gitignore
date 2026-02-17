@@ -1,4 +1,4 @@
-/[L]ibrary/
+/Library/
 /[Tt]emp/
 /[Oo]bj/
 /[Bb]uild/
@@ -9,6 +9,10 @@
 # Archivos de configuración de momeria y temporales
 MemoryCaptures/
 Recorded/
+
+# Crash reports de Unity
+sysinfo.txt
+*.stackdump
 
 # Archivos de Visual Studio 
 dode
